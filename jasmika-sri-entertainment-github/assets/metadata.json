@@ -1,0 +1,34 @@
+{
+  "videos/short-films/neon-horizon-reel.mp4": {
+    "title": "Neon Horizon",
+    "description": "A neo-noir sci-fi short exploring memory, rain-drenched architecture, and synthetic light."
+  },
+  "videos/advertisements/aurelia-timepiece-campaign.mp4": {
+    "title": "Aurelia — Precision in Shadow",
+    "description": "High-contrast macro commercial film sculpted with royal blue and hyacinth studio lighting."
+  },
+  "videos/cinematic/monsoon-echoes-trailer.mp4": {
+    "title": "Monsoon Echoes",
+    "description": "Blue-hour coastal cinematography capturing quiet scale, atmosphere, and natural motion."
+  },
+  "videos/promotional/studio-vision-showreel.mp4": {
+    "title": "Jasmika Sri — Studio Vision",
+    "description": "Our signature promotional reel showcasing atmosphere, motion design, and visual craft."
+  },
+  "photos/cinematic/midnight-rooftop-frame.jpg": {
+    "title": "Midnight Rooftop Frame",
+    "description": "Anamorphic night cinematography study framed above rain-slicked city lights."
+  },
+  "photos/portraits/velvet-rim-portrait.jpg": {
+    "title": "Velvet Rim Portrait",
+    "description": "Dual-tone studio portraiture balancing cool royal highlights with blackberry shadows."
+  },
+  "photos/nature/indigo-aurora-pavilion.jpg": {
+    "title": "Indigo Aurora Pavilion",
+    "description": "Still alpine reflections at astronomical twilight under northern atmospheric haze."
+  },
+  "photos/creative/obsidian-prism-study.jpg": {
+    "title": "Obsidian Prism Study",
+    "description": "Optical refraction study bending blue and hyacinth light through suspended crystal."
+  }
+}

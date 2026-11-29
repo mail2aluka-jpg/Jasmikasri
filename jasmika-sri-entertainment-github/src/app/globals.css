@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  --jet: #08090d;
+  --blackberry: #171b3a;
+  --royal: #3b82f6;
+  --hyacinth: #8b5cf6;
+  --pure: #ffffff;
+}
+
+@theme inline {
+  --color-jet: var(--jet);
+  --color-blackberry: var(--blackberry);
+  --color-royal: var(--royal);
+  --color-hyacinth: var(--hyacinth);
+  --color-pure: var(--pure);
+  --font-display: var(--font-syne);
+  --font-sans: var(--font-jakarta);
+  --font-mono: var(--font-mono);
+}
+
+html {
+  background-color: #08090d;
+  color: #ffffff;
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: #08090d;
+  color: #ffffff;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.35);
+  color: #ffffff;
+}
+
+/* Subtle studio scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08090d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #3b82f6 0%, #8b5cf6 100%);
+  border-radius: 9999px;
+}
+
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(23, 27, 58, 0.45) 0%,
+    rgba(8, 9, 13, 0.72) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.brand-gradient-text {
+  background: linear-gradient(120deg, #ffffff 10%, #93c5fd 52%, #c4b5fd 92%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-accent-gradient {
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+}
+
+.cinema-vignette {
+  background: radial-gradient(
+    circle at 50% 45%,
+    rgba(59, 130, 246, 0.12) 0%,
+    rgba(139, 92, 246, 0.08) 32%,
+    rgba(8, 9, 13, 0.92) 78%,
+    #08090d 100%
+  );
+}
+
+@keyframes slowPulseGlow {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.75;
+    transform: scale(1.06);
+  }
+}
+
+.animate-glow-breathe {
+  animation: slowPulseGlow 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-glow-breathe {
+    animation: none;
+  }
+}
